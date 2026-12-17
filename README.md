@@ -1,6 +1,6 @@
 # 👋 Olá, sou Henrique Lara
 
-Sou estudante de Ciência da Computação no 6º período da PUC Minas, com foco na integração entre desenvolvimento de software e fundamentos estatísticos avançados para impulsionar técnicas de machine learning.
+Sou estudante de Ciência da Computação no último período da PUC Minas, com foco na integração entre desenvolvimento de software e fundamentos estatísticos avançados para impulsionar técnicas de machine learning.
 
 ## 🚀 Sobre Mim
 
